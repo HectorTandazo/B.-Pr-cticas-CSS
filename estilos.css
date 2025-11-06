@@ -1,0 +1,390 @@
+#parrafo1 {
+    color: brown;
+    /*Color de texto*/
+    font-weight: bold;
+    /*Ancho de texto*/
+    text-align: right;
+    /*Alineado derecha*/
+}
+
+#parrafo2 {
+    color: green;
+    font-weight: light;
+    text-align: center;
+}
+
+#parrafo3 {
+    color: blue;
+    text-transform: uppercase;
+    /*Mayúscula*/
+    text-align: justify;
+}
+
+.ClaseParrafos {
+    background-color: burlywood;
+    margin-left: 50px;
+    margin-right: 50px;
+    padding: 20px;
+}
+
+#div1 {
+    background-color: burlywood;
+    margin: 20px;
+}
+
+#div2 {
+    background-color: burlywood;
+    margin-left: 20px;
+}
+
+#div3 {
+    background-color: burlywood;
+    margin-left: 20px;
+    margin-right: 20px;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+#div4 {
+    background-color: burlywood;
+    margin: 40px;
+    padding: 20px;
+}
+
+#div5 {
+    background-color: burlywood;
+    margin: 20px;
+    padding-left: 20px;
+    padding-right: 20px;
+    padding-top: 40px;
+    padding-bottom: 40px;
+}
+
+
+* {
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+#cabecera {
+
+    background-color: #EEEEEE;
+    padding: 10px;
+    /*margen-interno*/
+    color: #539cdc;
+}
+
+#menu {
+    background-color: #337AB7;
+    padding: 10px;
+    margin-bottom: 5px;
+    /*margen abajo*/
+}
+
+a.item_menu {
+    color: white;
+    /*Color de texto*/
+    text-decoration: none;
+    /*Quitar subrayado*/
+    padding-top: 10px;
+    /*arriba*/
+    padding-bottom: 10px;
+    /*abajo*/
+    padding-left: 5px;
+    /*izq*/
+    padding-right: 5px;
+    /*der*/
+}
+
+a.item_menu:hover {
+    background-color: #539cdc;
+    /*Color de fondo*/
+}
+
+#img1 {
+    border: 5px solid red;
+    /*tamaño tipo color*/
+    width: 20%;
+}
+
+#img2 {
+    width: 20%;
+    border-radius: 5%;
+    border: 2px solid gray;
+}
+
+#img3 {
+    width: 20%;
+    opacity: 0.5;
+    /*De 0 a 1 . 0 = muy opaco 1 = sin opacidad*/
+}
+
+#img3:hover {
+    opacity: 1;
+    width: 22%;
+}
+
+#fondo_color {
+    background-color: rgb(172, 241, 246);
+    height: 1500px;
+    width: 100%;
+    z-index: -1;
+    position: absolute;
+}
+
+#fondo_imagen {
+    background-image: url(barcelona.jpg);
+    height: 1500px;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    opacity: 0.5;
+    z-index: -1;
+    position: absolute;
+}
+
+#fondo_fijo {
+    background-image: url(https://bushop.com/ecuador/wp-content/uploads/sites/5/2020/08/volcan-mas-alto-del-mundo.jpg);
+    height: 1500px;
+    width: 100%;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center center;
+    background-attachment: fixed;
+    opacity: 0.5;
+    z-index: -1;
+    position: absolute;
+}
+
+/* Dropdown------------------ */
+/* Contenedor de dropdown */
+.dropdown {
+    position: relative;
+    display: inline-block;
+}
+
+/* Menú desplegable (oculto por decto) */
+.dropdown-content {
+    display: none;
+    position: absolute;
+    background-color: white;
+    min-width: 160px;
+    box-shadow: 0px 8px 16px rgba(0, 0, 0, 0.2);
+    border-radius: 8px;
+    overflow: hidden;
+    margin-top: 10px;
+}
+
+/* Opciones dentro del dropdown*/
+.dropdown-content a {
+    color: #333;
+    display: none;
+    padding: 10px 15px;
+    text-decoration: none;
+    display: block;
+    border-bottom: 1px solid #eee;
+}
+
+/* Efecto al pasar el ratón sobre una opción */
+.dropdown-content a:hover {
+    background-color: #337AB7;
+    color: white;
+}
+
+/* Mostrar el menú al pasar el mouse el contenedor*/
+.dropdown:hover .dropdown-content {
+    display: block;
+}
+
+/* Cambiar el color del botón al psar el mouse */
+.dropdown:hover .dropbtn {
+    background-color: #2980b9;
+}
+
+/*FIN DE DROPDOWN*/
+/*Inicio de los contenedores*/
+.contenedor {
+    display: flex;
+}
+
+.div_izquierda {
+    width: 50%;
+    /* Ambos divs ocuparán el 50% del abcgi del contenedor*/
+    height: 400px;
+    background-color: greenyellow;
+    margin-right: 10px;
+}
+
+.div_derecha {
+    width: 50%;
+    background-color: aqua;
+}
+
+/* Fin de los contenedores */
+/* degradados */
+#deg1 {
+    height: 200px;
+    background-image: linear-gradient(blue, skyblue);
+}
+
+#deg2 {
+    height: 200px;
+    background-image: linear-gradient(blue, white, green);
+}
+
+#deg3 {
+    height: 200px;
+    background-image: linear-gradient(to right, green, yellow, red);
+}
+
+@font-face {
+    font-family: 'Instagram';
+    src: url('Instagram.ttf') format('truetype');
+    font-style: normal;
+    font-weight: normal;
+}
+
+#deg4 {
+    font-family: Instagram;
+    font-size: 80px;
+    text-align: center;
+    color: white;
+    height: 400px;
+    background-image: linear-gradient(to right, #523fcf, #af289d, #e8223c, #f6ba50);
+    align-items: center;
+    justify-content: center;
+    display: flex;
+}
+
+/* fin de degradados*/
+/* Inicio de Animaciones*/
+#transicion {
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+    transition: width 1s;
+}
+
+#transicion:hover {
+    width: 200px;
+}
+
+#animacion {
+    width: 100px;
+    height: 100px;
+    background-color: blue;
+    animation-name: ejemplo1;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+}
+
+@keyframes ejemplo1 {
+    from {
+        background-color: blue;
+    }
+
+    to {
+        background-color: red;
+    }
+}
+
+#animacion2 {
+    width: 100px;
+    height: 100px;
+    background-color: green;
+    animation-name: ejemplo2;
+    animation-duration: 3s;
+    animation-iteration-count: infinite;
+    position: relative;
+}
+
+@keyframes ejemplo2 {
+    0% {
+        left: 0px;
+        top: 0px
+    }
+
+    25% {
+        left: 200px;
+        top: 0px
+    }
+
+    50% {
+        left: 200px;
+        top: 200px
+    }
+
+    75% {
+        left: 0px;
+        top: 200px
+    }
+
+    100% {
+        left: 0px;
+        top: 0px
+    }
+}
+
+/* Fin de animacion*/
+/* Inicio del Fomulario*/
+#registro{
+    border-collapse: collapse;
+    font-size: 14px;
+}
+
+#registro label {
+    font-size: 14px; /* Tamaño 14px */
+    text-align: right; /* Aliniacion a la derecha */
+    padding-right: 10px; /* Separación de la etiqueta al input */
+}
+
+#registro input[type="text"]{
+    padding: 5px; /* Padding 5px */
+    margin: 5px; /* Margin 5px arriba y abajo */
+    font-weight: bold; /* Negrita */
+    color: blue; /* Letra azul */
+}
+
+/* Estilos de los botones "submit" y "reset" */
+/* Estilo específico para el botón "Enviar"*/
+#registro input[type="submit"] {
+    background-color: green; /* Verde */
+    font-weight: bold;
+    color: white; /* Letra blanca */
+    padding: 5px; /* Padding 5px */
+    border-radius: 5px; /* Border radius 5px */
+    border: none;
+    margin: 5px 5px 5px 0; /* Un pequeño margen para separarlos */
+}
+
+/* Estilo específico para el botón "Borrar" (Reset) */
+#registro input[type="reset"] {
+    background-color: red; /* Rojo */
+    font-size: 14px;
+    font-weight: bold;
+    color: white; /* Letra blanca */
+    padding: 5px; /* Padding 5px */
+    border-radius: 5px; /* Border radius 5px */
+    border: none; 
+    margin: 5px 5px 5px 0; /* Un pequeño margen para separarlos */
+}
+
+/* Método hover: cambia a color más claro al pasar el mouse */
+#registro input[type="submit"]:hover {
+    background-color: #6CC06C; /* Verde más claro */
+}
+
+#registro input[type="reset"]:hover {
+    background-color: #FF6666; /* rojo mas claro */
+}
+/*Fin del Formulario*/
+
+#footer {
+    background-color: #337AB7;
+    color: white;
+    padding: 10px;
+    box-shadow: 10px 5px 5px gray;
+    /*Sombra*/
+    font-size: small;
+    /*Tamaño: pequeña*/
+}
